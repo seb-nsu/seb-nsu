@@ -37,12 +37,16 @@ A calm website in plain German: PC, smartphone, video calls, online safety, with
 - [*Couch Quest*](https://github.com/seb-nsu/Max-against-the-world): concept and production of a 2D point-and-click adventure game, with a decision log for every choice ([play in the browser](https://seb-nsu.github.io/Max-against-the-world/))
 - [*Two Behind The Wheel*](https://github.com/seb-nsu/Two-behind-the-wheel): co-op survivors-like for exactly two players in one vehicle, one drives and one shoots; playable prototype with online co-op
 - [*You Are Not Allowed*](https://github.com/seb-nsu/You-are-not-allowed): online party game for 3 to 8 players with voice chat; one player is the bouncer, the others have to talk their way into the club
+- [*Sonntag*](https://github.com/seb-nsu/Sonntag): deduction game in a time loop; a lost-property clerk relives the same Sunday and reads from found objects how the day's disaster comes about. Three acts with 13 cases, playable to the end
+- [*Sleeping Giant*](https://github.com/seb-nsu/Sleeping-Giant): single-player incremental mining game; you dig gold out of a sleeping giant, and it only counts once it is off him. Playable graybox
+- [*Steal from the Giant*](https://github.com/seb-nsu/Steal-from-the-giant): online co-op for 2 to 4 players on the same giant; concept finished, no code yet
+- [*FITCORE*](https://github.com/seb-nsu/Fitness_App): personal training app; the PC plans the workouts, the phone plays them offline from a link or QR code
 
 ### Private projects
 Not public, so no links. Happy to show them on request.
 
 - *Spürnase*: read and search access to the whole public web for AI agents, as a command-line tool and an MCP server. No API keys and no browser cookies; the generic path works for any page, and site adapters only add extra data. Results come back as uniform JSON with fallback chains.
-- *Project Map*: a knowledge graph across all my repositories. It shows purpose, stack and status of each project, how repositories depend on each other, which building blocks are built more than once, and where decisions (ADRs) and open questions sit. Updated automatically and viewable as an interactive map.
+- *Project Map*: a knowledge graph across all my repositories. It shows purpose, stack and status of each project, how repositories depend on each other, which building blocks are built more than once, and where decisions (ADRs) and open questions sit. Viewable as an interactive map.
 - *CuraPlan*: project management for classic, agile and hybrid projects in one tool, derived from DerKurator AI. Rule-based decisions instead of AI gut feeling, time booking from the Outlook calendar, sprints with a definition of ready, and team capacity planning confirmed by line managers. Delivered in six releases.
 - *FOCUS Cockpit*: an enterprise FinOps platform that normalises cloud, SaaS, AI and data-centre costs to the FOCUS 1.4 standard. Cost allocation that always adds up, budgets with alerts, anomaly detection, forecasting and month-end close with four-eyes approval. Row-level permissions per company, division and cost centre.
 - *Bikerepair*: a mobile bike repair service with a customer app, a technician app and workshop software on one backend.
